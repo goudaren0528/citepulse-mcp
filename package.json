@@ -1,0 +1,47 @@
+{
+  "name": "citepulse-mcp",
+  "version": "0.1.0",
+  "description": "Read-only CLI & MCP server for CitePulse AI Search Readiness & AEO audits (Claude Code, Cursor, Codex)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "citepulse-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"require('node:fs').chmodSync('dist/cli.js', 0o755)\"",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run build",
+    "test": "node --test tests/*.test.mjs",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "aeo",
+    "geo",
+    "ai-search",
+    "seo",
+    "llms-txt",
+    "claude-code",
+    "cursor",
+    "citepulse"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  },
+  "homepage": "https://citepulse.pro/aeo-checker"
+}
