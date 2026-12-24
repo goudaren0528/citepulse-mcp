@@ -1,6 +1,6 @@
 {
   "name": "citepulse-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.goudaren0528/citepulse-mcp",
   "description": "Read-only CLI & MCP server for CitePulse AI Search Readiness & AEO audits (Claude Code, Cursor, Codex)",
   "license": "MIT",

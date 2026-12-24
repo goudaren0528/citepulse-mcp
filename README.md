@@ -61,7 +61,7 @@ npx citepulse-mcp audit https://example.com --refresh
 
 ## Official MCP Registry
 
-Registered name: `io.github.goudaren0528/citepulse-mcp` (`server.json` + `package.json#mcpName`). Publication is pending `citepulse-mcp@0.1.1`, because the already-published `0.1.0` predates the required `mcpName` field. Owner runbook: [docs/mcp-registry-publish-checklist.md](docs/mcp-registry-publish-checklist.md).
+Registered name: `io.github.goudaren0528/citepulse-mcp` (`server.json` + `package.json#mcpName`). Release `citepulse-mcp@0.1.1` adds the `mcpName` required by the registry; the MCP Registry listing is pending the owner's authenticated `mcp-publisher` run. Owner runbook: [docs/mcp-registry-publish-checklist.md](docs/mcp-registry-publish-checklist.md).
 
 ## License
 
