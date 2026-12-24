@@ -13,8 +13,16 @@
     "README.md",
     "LICENSE"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/goudaren0528/citepulse-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/goudaren0528/citepulse-mcp/issues"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json && node -e \"require('node:fs').chmodSync('dist/cli.js', 0o755)\"",
+    "prepack": "npm run build",
     "typecheck": "tsc --noEmit",
     "pretest": "npm run build",
     "test": "node --test tests/*.test.mjs",
