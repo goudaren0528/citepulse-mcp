@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.goudaren0528/citepulse-mcp",
+  "title": "CitePulse AI Search Readiness Auditor",
+  "description": "Read-only MCP server for CitePulse AI search readiness and AEO audits of public websites.",
+  "version": "0.1.1",
+  "websiteUrl": "https://citepulse.pro/aeo-checker",
+  "repository": {
+    "url": "https://github.com/goudaren0528/citepulse-mcp",
+    "source": "github",
+    "id": "1505482855"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "citepulse-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

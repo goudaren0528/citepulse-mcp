@@ -1,6 +1,7 @@
 {
   "name": "citepulse-mcp",
   "version": "0.1.0",
+  "mcpName": "io.github.goudaren0528/citepulse-mcp",
   "description": "Read-only CLI & MCP server for CitePulse AI Search Readiness & AEO audits (Claude Code, Cursor, Codex)",
   "license": "MIT",
   "type": "module",
@@ -24,6 +25,7 @@
     "build": "tsc -p tsconfig.json && node -e \"require('node:fs').chmodSync('dist/cli.js', 0o755)\"",
     "prepack": "npm run build",
     "typecheck": "tsc --noEmit",
+    "validate:server-json": "node scripts/validate-server-json.mjs",
     "pretest": "npm run build",
     "test": "node --test tests/*.test.mjs",
     "start": "node dist/cli.js"
@@ -49,6 +51,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.15.0",
+    "ajv": "^8.20.0",
     "typescript": "^5.8.3"
   },
   "homepage": "https://citepulse.pro/aeo-checker"

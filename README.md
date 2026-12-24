@@ -59,6 +59,10 @@ npx citepulse-mcp audit https://example.com --json
 npx citepulse-mcp audit https://example.com --refresh
 ```
 
+## Official MCP Registry
+
+Registered name: `io.github.goudaren0528/citepulse-mcp` (`server.json` + `package.json#mcpName`). Publication is pending `citepulse-mcp@0.1.1`, because the already-published `0.1.0` predates the required `mcpName` field. Owner runbook: [docs/mcp-registry-publish-checklist.md](docs/mcp-registry-publish-checklist.md).
+
 ## License
 
 MIT — built by [CitePulse](https://citepulse.pro/aeo-checker).
